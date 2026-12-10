@@ -77,19 +77,12 @@ function App() {
             >
               email
             </a>
-            ,{" "}
+            {" "}or on my {" "}
             <a
               href="https://www.linkedin.com/in/isaachkwu"
               className="text-blue-500 hover:underline"
             >
               LinkedIn
-            </a>
-            , or{" "}
-            <a
-              href="https://github.com/isaachkwu"
-              className="text-blue-500 hover:underline"
-            >
-              GitHub
             </a>
             .
           </p>

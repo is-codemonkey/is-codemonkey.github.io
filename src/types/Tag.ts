@@ -26,7 +26,7 @@ export const tagCategories: TagCategories = {
   },
   'Framework': {
     tagCategory: 'Framework',
-    tags: ['React', 'Node.js', 'Django', 'Maven', 'Gradle', 'Android', 'Celery', 'Three.js', 'D3.js', 'PyTorch'],
+    tags: ['React', 'Node.js', 'Django', 'Maven', 'Gradle', 'Android', 'Celery', 'Anuglar', 'React Native', 'Ionic', 'Flutter', 'Three.js', 'D3.js', 'PyTorch'],
     color: 'bg-emerald-200',
     borderColor: 'border-emerald-200'
   },

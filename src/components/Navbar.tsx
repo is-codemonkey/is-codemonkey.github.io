@@ -13,9 +13,9 @@ interface NavigationItem {
 }
 
 const navigation: NavigationItem[] = [
-  { name: "# Works", href: "#works", current: true },
-  { name: "# Skills", href: "#skills", current: false },
-  { name: "# Contact", href: "#contact", current: false },
+  { name: "_works", href: "#works", current: true },
+  { name: "_skills", href: "#skills", current: false },
+  { name: "_contact", href: "#contact", current: false },
 ];
 
 export default function Navbar() {

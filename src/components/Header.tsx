@@ -15,12 +15,12 @@ const Header: React.FC<HeaderProps> = ({
     <header className={cn(className)}>
       <span
         className={cn(
-          "font-extralight text-5xl isolate relative whitespace-nowrap ",
+          "font-extralight text-5xl isolate relative whitespace-nowrap font-unica font-extralight text-gray-800",
           "after:content-[''] after:absolute",
           `after:-bottom-1 after:left-4 after:w-full after:h-[70%] ${textColorClassName}`
         )}
       >
-        # {title}
+        _{title}
       </span>
     </header>
   );

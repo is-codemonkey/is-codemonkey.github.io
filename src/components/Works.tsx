@@ -12,7 +12,7 @@ const Works: React.FC<WorksProps> = ({ handleWorkClick }) => {
   return (
     <div id="works" className="py-5 scroll-m-15">
       <Header
-        title="Works"
+        title="works"
         textColorClassName="after:bg-red/10"
         className="pb-6"
       />

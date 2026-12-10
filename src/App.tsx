@@ -77,7 +77,7 @@ function App() {
             >
               email
             </a>
-            {" "}or on my {" "}
+            {" "}or on{" "}
             <a
               href="https://www.linkedin.com/in/isaachkwu"
               className="text-blue-500 hover:underline"
